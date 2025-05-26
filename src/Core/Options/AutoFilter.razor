@@ -8,6 +8,6 @@
 
     internal override void ApplyOption(IXLWorksheet worksheet)
     {
-        worksheet.RangeUsed().SetAutoFilter(Use);
+        worksheet.RangeUsed()?.SetAutoFilter(Use);
     }
 }
